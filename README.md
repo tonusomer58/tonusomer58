@@ -1,6 +1,6 @@
 ### Hi, I'm Ömer Tonus 👋
 
-**3rd-Year Computer Engineering Student** at Yozgat Bozok University, Turkey (`GPA: 3.50 / 4.00`)  
+**3rd-Year Computer Engineering Student** at Yozgat Bozok University, Turkey (`GPA: 3.15 / 4.00`)  
 Focused on **Embedded Systems, Hardware–Software Integration, Autonomous Robotics, Computer Vision & AI**.  
 *Currently seeking a 2-month **Erasmus+ Traineeship** (Summer 2027, EU-funded).*
 
